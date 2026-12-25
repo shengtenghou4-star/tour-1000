@@ -1,0 +1,152 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; frame-src 'self' about:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; worker-src blob:; media-src blob: data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,"><title>Tour 1000</title><style>:root{--ink:#13364b;--accent:#b2ffe2;--hi:#0e7767;--line:#ccdeda;--bg:#f2f7f4;--surface:#ffffff}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-wrap:anywhere}
+header,main{max-width:1240px;width:94%;margin:auto}header,.row,.word,nav,.actions{display:flex;align-items:center;gap:10px}header,.row{justify-content:space-between}header{min-height:82px}.row,.actions{flex-wrap:wrap}header strong{font-size:1.21rem;letter-spacing:-.04em}small{display:block;font-size:.78rem;opacity:.78;font-weight:600}.word{line-height:1.3}.insignia{font-size:1.55rem;width:44px;flex:none;display:grid;place-items:center;height:44px;color:var(--accent);background:var(--ink);border-radius:14px}nav{flex-shrink:0}button,select,input,textarea{font:inherit;max-width:100%;padding:10px 13px;border:1px solid var(--line);background:var(--surface);border-radius:10px;color:inherit;min-width:0}button,select{cursor:pointer;font-size:.9rem;font-weight:600}button:hover:not(:disabled){box-shadow:0 0 0 2px var(--hi)}button:disabled{opacity:.45;cursor:default}.primary{color:var(--accent);background:var(--ink);border-color:transparent}#stat svg{vertical-align:middle}main{padding:10px 0 50px}article,aside,dialog,.panel{color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;min-width:0}dialog{width:min(94%,480px)}dialog::backdrop{background:#111b2bc2}dialog .row{margin-bottom:14px}h1,h2,h3,p{margin:0 0 14px}h1{font-size:clamp(1.85rem,3.4vw,3.05rem);letter-spacing:-.045em;line-height:1.15;margin:8px 0}h2{font-size:1.23rem}p{opacity:.86}.hero{margin:5px 0 25px}.hero small{font:bold .78rem/1.3 Consolas,monospace;letter-spacing:.12em}.hero p{max-width:860px;margin-bottom:0}.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(290px,1fr);gap:18px;align-items:start}.stack{display:grid;gap:16px;min-width:0}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:block;font-size:.88rem;font-weight:600;margin-bottom:11px}label input,label select,textarea{width:100%;display:block;margin-top:5px;font-size:1rem;font-weight:400}input[type=range]{padding:0;accent-color:var(--hi)}#toast:not(:empty){position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--surface);border-radius:13px;padding:13px 22px;z-index:9}.big{font-size:clamp(1.7rem,4vw,3.35rem);font-weight:730;letter-spacing:-.05em;font-variant-numeric:tabular-nums;line-height:1.2}.metric{padding:15px;border-radius:13px;background:var(--bg)}.metric b{font-size:1.37rem}.scroll{overflow:auto}table{width:100%;text-align:start;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:12px 9px;border-bottom:1px solid var(--line);text-align:start}th{font-size:.79rem;opacity:.85}canvas{display:block;max-width:100%}.frame{width:100%;border:none;border-radius:15px;background:#080f1f;display:block;height:calc(100dvh - 160px);min-height:440px}.bar{margin-bottom:10px;font-size:.86rem}.bar p{flex:1;margin:0;min-width:165px}.wide{width:100%}[hidden]{display:none!important}hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+@media(max-width:810px){.layout{grid-template-columns:1fr}#stat span{display:none}article,aside,.panel{padding:16px}.insignia{width:35px;height:35px;border-radius:10px}header strong{font-size:1rem}header{min-height:67px}.word{gap:6px}nav{gap:5px}nav select{min-width:0;width:94px;font-size:.79rem;padding:9px 5px}nav button{padding:9px}button{padding:9px 11px}.frame{height:calc(100dvh - 186px)}main{padding-top:3px}.hero{margin-bottom:18px}h1{font-size:1.75rem}.actions{gap:6px}}
+
+header .word{min-width:0}button,input,select{touch-action:manipulation}
+input[type=checkbox]{display:inline-block;width:auto;accent-color:var(--hi)}
+textarea{resize:vertical}canvas{width:100%;height:auto}
+.frame{min-height:420px;height:calc(100dvh - 156px)}
+.frame:fullscreen{border-radius:0;height:100dvh;min-height:0}
+.actions{gap:9px}summary{cursor:pointer}#notice{font-size:.95rem}
+.meta{margin:15px 0;font-variant-numeric:tabular-nums}
+@media(max-width:810px){.frame{height:calc(100dvh - 208px)}.bar p{flex:1 1 100%}#stat{padding:8px}.actions{gap:6px}.fields{gap:7px}label input{padding:8px}#notice{font-size:.85rem}}
+@media(max-width:390px){header strong{font-size:.88rem}.word small{font-size:.7rem}.insignia{width:28px;height:32px;font-size:1.1rem}nav select{width:85px}}
+.pillars,.cycles{display:grid;gap:8px;text-align:center;grid-template-columns:repeat(4,1fr)}
+.pillars .big{color:var(--hi);margin:10px auto;font-family:Georgia,"KaiTi",serif}
+.cycles{grid-template-columns:repeat(5,1fr)}.cycles .metric,.pillars .metric{padding:13px 4px}
+.rail{background:var(--accent);height:22px;border-radius:6px;overflow:hidden;margin:6px 0 14px}.rail div{height:100%;background:var(--hi)}
+@media(max-width:570px){.cycles{grid-template-columns:repeat(3,1fr)}.pillars{font-size:12px;gap:4px}.pillars .big{font-size:2rem}}
+</style></head><body>
+<header></header><main></main><dialog></dialog><div id="toast" role="status"></div><script>const APP={"id":"tour-1000","brand":"Tour 1000","icon":"⤳","tag":"1 000 / EUCLIDEAN TSP"},TEXT={"stats":"使用统计|使用統計|Usage|利用状況|사용 통계|Uso|Utilisation|Nutzung|Uso|Статистика|الاستخدام","privacy":"默认关闭。仅在此浏览器统计近 30 天的次数，不上传。停用即清除。|預設關閉。只在此瀏覽器統計近 30 天的次數，不上傳。停用即清除。|Off by default. Counts for 30 days stay in this browser. Switch off to erase.|初期設定はオフ。30 日分の回数を端末に保存。オフで消去。|기본 꺼짐. 이 브라우저에 30일간 횟수만 저장하며 끄면 삭제합니다.|Desactivado por defecto. Recuentos locales de 30 días. Desactiva para borrar.|Désactivé par défaut. Compteurs locaux sur 30 jours. Désactiver pour effacer.|Standardmäßig aus. Zählt 30 Tage lokal. Ausschalten löscht alles im Zähler.|Desativado por padrão. Contagens locais de 30 dias. Desative para apagar.|По умолчанию выключено. Счётчики за 30 дней хранятся локально. Отключение их удаляет.|معطّل افتراضياً. تُحفظ الأعداد محلياً لمدة ٣٠ يوماً وتُمسح عند التعطيل.","opens":"打开|開啟|Opens|起動|실행|Aperturas|Ouvertures|Aufrufe|Aberturas|Запуски|مرات الفتح","uses":"操作|操作|Actions|操作|동작|Acciones|Actions|Aktionen|Ações|Действия|الإجراءات","exports":"导出次数|匯出次數|Exports|出力数|내보낸 횟수|Exportaciones|Exports|Exporte|Exportações|Выгрузки|مرات التصدير","on":"开启统计|開啟統計|Enable|有効にする|켜기|Activar|Activer|Aktivieren|Ativar|Включить|تفعيل","off":"停用并清除|停用並清除|Disable and erase|停止して消去|끄고 삭제|Desactivar y borrar|Désactiver et effacer|Ausschalten und löschen|Desativar e apagar|Отключить и очистить|تعطيل ومسح","export":"导出|匯出|Export|出力|내보내기|Exportar|Exporter|Exportieren|Exportar|Экспорт|تصدير","error":"操作失败，请检查输入和浏览器设置|操作失敗，請檢查輸入與瀏覽器設定|Check your input and browser settings|入力とブラウザ設定を確認してください|입력 및 브라우저 설정을 확인하세요|Revisa los datos y el navegador|Vérifiez les données et le navigateur|Eingaben und Browser prüfen|Confira a entrada e o navegador|Проверьте ввод и браузер|تحقق من البيانات وإعدادات المتصفح","reset":"重置|重設|Reset|リセット|초기화|Restablecer|Réinitialiser|Zurücksetzen|Redefinir|Сброс|إعادة ضبط","save":"保存|儲存|Save|保存|저장|Guardar|Enregistrer|Speichern|Salvar|Сохранить|حفظ","del":"删除|刪除|Delete|削除|삭제|Eliminar|Supprimer|Löschen|Excluir|Удалить|حذف","demo":"示例|範例|Example|例|예시|Ejemplo|Exemple|Beispiel|Exemplo|Пример|مثال","title":"千城路线实验室|千城路線實驗室|Thousand-city tour|千都市ルート|천 도시 경로|Ruta de mil ciudades|Circuit de mille villes|Tausend Städte|Rota de mil cidades|Тысяча городов|مسار ألف مدينة","intro":"从 0 号城市出发，每城一次，再回到起点。比较最近邻与参考路线，或导入自己的排列验证。|從 0 號城市出發，每城一次，再回到起點。比較最近鄰與參考路線，或匯入自己的排列。|Visit each city once and return to city 0. Compare a nearest-neighbor tour with a reference route or verify your own order.|都市0から全都市を一度ずつ回り、戻ります。最近近傍法と参考経路を比較し、自分の経路も検証できます。|0에서 각 도시를 한 번씩 거쳐 돌아옵니다. 최근접 경로와 참고 경로를 비교하거나 직접 검증하세요.|Parte de 0, visita cada ciudad una vez y vuelve. Compara el vecino más cercano con la referencia o verifica tu ruta.|Partez de 0, passez une fois par chaque ville et revenez. Comparez au plus proche voisin ou testez votre circuit.|Von 0 jede Stadt einmal besuchen und zurückkehren. Nächsten Nachbarn mit der Referenz vergleichen oder eigene Route prüfen.|Saia de 0 e volte após visitar cada cidade uma vez. Compare o vizinho mais próximo com a referência ou teste outra rota.|Из города 0 посетите каждый город один раз и вернитесь. Сравните два маршрута или проверьте свой.|انطلق من 0 وزر كل مدينة مرة واحدة ثم عد. قارن أقرب جار بالمسار المرجعي أو اختبر ترتيبك.","ref":"参考路线|參考路線|Reference|参考経路|참고 경로|Referencia|Référence|Referenz|Referência|Пример|مرجعي","near":"最近邻|最近鄰|Nearest neighbor|最近近傍|최근접|Vecino más cercano|Plus proche voisin|Nächster Nachbar|Vizinho mais próximo|Ближайший сосед|أقرب جار","length":"闭合路程|閉合路程|Total distance|総距離|총 거리|Distancia total|Distance totale|Gesamtlänge|Distância total|Длина пути|المسافة الكلية","step":"优化一次|最佳化一次|Improve once|1回改善|한 번 개선|Mejorar una vez|Améliorer une fois|Einmal verbessern|Melhorar uma vez|Улучшить|تحسين واحد","load":"验证路线|驗證路線|Check route|検証|경로 검사|Verificar ruta|Vérifier|Prüfen|Verificar rota|Проверить|تحقق","format":"1000 个整数，以 0 开头，不重复。|1000 個整數，以 0 開頭，不重複。|1,000 unique integers starting with 0.|0から始まる重複のない1000個の整数。|0으로 시작하는 서로 다른 정수 1000개.|Mil enteros distintos empezando por 0.|1 000 entiers distincts en commençant par 0.|1000 verschiedene ganze Zahlen ab 0.|Mil inteiros distintos começando por 0.|1000 разных целых чисел начиная с 0.|ألف عدد صحيح مختلف بدءاً من 0.","no":"未找到更短的两边交换|未找到更短的兩邊交換|No shorter 2-opt move|短縮できません|개선 없음|Sin mejora 2-opt|Aucun gain 2-opt|Keine 2-opt-Verbesserung|Sem melhoria 2-opt|Улучшений 2-opt нет|لا تحسين 2-opt","undo":"撤销|復原|Undo|戻す|취소|Deshacer|Annuler|Zurück|Desfazer|Отмена|تراجع"},DATA=[0,40,721,329,914,295,742,163,441,829,798,222,897,241,655,375,699,813,419,996,356,549,79,825,387,105,854,734,518,681,391,985,1,498,252,269,126,588,689,791,454,703,521,299,533,598,612,473,884,686,78,992,94,967,758,333,617,691,344,318,65,102,644,364,406,766,75,716,556,875,543,765,654,937,276,520,781,918,164,841,613,624,685,524,45,614,360,158,172,263,882,974,58,718,755,641,39,665,471,347,335,325,485,760,96,876,582,382,300,874,403,228,604,910,990,428,776,771,680,713,873,37,384,496,670,264,987,618,877,677,397,12,395,89,396,225,150,595,835,432,178,330,100,658,712,728,580,24,73,700,165,517,764,833,93,913,32,266,785,352,209,995,694,815,377,291,711,488,17,940,69,211,41,25,603,26,851,27,510,322,844,642,133,154,866,657,83,194,777,49,519,599,495,870,8,66,326,460,902,528,901,710,184,430,794,162,961,903,793,616,656,682,695,637,68,307,643,353,633,977,984,577,38,947,802,139,587,748,983,349,930,95,500,505,979,413,28,305,357,338,564,929,118,856,177,935,861,161,213,586,504,773,928,132,593,645,629,380,23,585,590,223,553,321,157,675,693,733,61,459,659,204,418,115,175,70,589,112,309,986,640,42,570,862,767,860,705,254,34,922,950,444,745,538,975,790,534,708,358,179,151,302,487,345,662,768,465,806,896,319,455,738,390,284,351,314,664,246,826,18,630,217,7,867,414,313,535,889,872,147,363,597,297,737,789,847,848,887,783,555,864,714,376,3,858,717,855,121,971,959,74,509,481,108,493,101,660,189,201,786,497,943,725,167,769,472,63,220,906,15,306,257,958,817,480,315,117,799,508,77,605,438,140,463,436,687,994,957,912,775,672,216,85,739,808,379,881,933,631,491,316,431,752,273,484,402,562,9,546,88,336,434,103,969,461,296,76,304,744,317,761,622,342,838,965,722,341,242,57,107,232,692,346,649,830,143,278,440,750,575,816,541,170,934,86,998,651,548,156,907,456,545,141,702,443,963,945,124,558,231,271,850,265,274,772,262,666,417,845,411,386,332,673,196,753,198,280,723,757,409,283,256,109,871,726,579,539,942,490,704,891,719,371,399,536,926,22,736,470,212,44,253,429,559,210,840,515,159,523,804,467,251,581,849,846,91,190,243,584,626,812,707,10,312,113,801,261,131,308,348,837,289,51,502,462,435,878,370,292,247,894,920,303,667,569,981,831,227,244,807,260,623,368,966,174,369,948,747,398,155,160,437,52,394,927,218,203,503,129,464,14,288,621,513,53,763,64,298,653,982,852,457,908,87,149,416,301,900,447,373,795,782,648,650,84,383,469,931,811,506,839,182,235,821,609,820,893,279,142,787,250,532,401,286,822,29,186,531,628,144,924,483,843,964,238,720,287,863,54,5,567,859,671,578,442,522,59,828,48,268,899,277,636,166,259,796,527,634,888,542,422,869,424,55,423,43,337,668,20,171,405,219,206,476,446,202,374,762,98,814,805,127,294,388,466,236,367,530,551,978,883,334,439,393,988,679,560,191,123,492,759,183,359,724,591,619,499,561,366,323,608,146,853,215,886,797,898,16,135,610,954,392,378,239,735,452,237,134,698,116,372,128,925,602,362,214,997,635,706,774,275,114,47,537,544,453,780,255,282,62,433,400,571,21,355,293,448,917,200,615,482,168,130,683,552,968,407,208,99,788,501,449,911,230,973,110,732,72,879,547,625,33,153,486,529,120,272,944,185,207,970,311,991,938,751,809,574,450,451,980,267,50,221,404,993,960,290,730,35,827,885,4,389,138,328,915,339,82,249,779,554,557,684,895,800,354,67,145,600,320,81,563,566,647,921,583,697,746,949,572,340,193,715,512,137,31,892,663,568,119,106,592,125,270,80,810,770,620,661,427,343,327,946,412,468,576,803,19,696,999,868,678,749,916,514,778,229,111,234,90,310,474,727,601,989,857,596,526,754,181,676,784,224,494,741,365,6,445,60,941,489,226,233,951,188,415,458,632,606,136,408,688,420,350,923,865,594,573,824,248,972,426,173,410,909,192,638,475,955,936,842,976,740,690,122,180,30,56,652,956,152,890,646,36,421,425,385,823,611,565,71,701,331,729,952,92,245,240,511,477,756,169,478,932,836,516,11,258,743,361,639,195,479,525,46,627,962,104,205,97,324,939,669,2,281,731,148,905,832,818,285,13,199,507,919,550,381,540,819,834,176,197,709,607,904,880,953,792,674,187];
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s)),E=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const local={get(k){try{return JSON.parse(localStorage.getItem(APP.id+'.1.'+k))}catch{return null}},set(k,v){try{localStorage.setItem(APP.id+'.1.'+k,JSON.stringify(v));return true}catch{return false}},del(k){try{localStorage.removeItem(APP.id+'.1.'+k)}catch{}}}
+const codes='zh-CN zh-TW en ja ko es fr de pt ru ar'.split(' '),languages='简体中文 繁體中文 English 日本語 한국어 Español Français Deutsch Português Русский العربية'.split(' ')
+let lang=local.get('language')||((/^zh/i.test(navigator.language))?(/tw|hk|hant/i.test(navigator.language)?'zh-TW':'zh-CN'):navigator.language.split('-')[0])
+if(!codes.includes(lang))lang='en'
+const ix=()=>codes.indexOf(lang),tr=s=>s.split('|')[ix()]||s.split('|')[2],L=k=>tr(TEXT[k])
+const $main=$('main')
+function shell(){
+ document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr'
+ document.title=L('title')+' · '+APP.brand
+ $('header').innerHTML=`<div class="word"><span class="insignia">${APP.icon}</span><div><strong>${APP.brand}</strong><small>${L('title')}</small></div></div>
+ <nav><button id="stat" title="${L('stats')}"><svg width="17" height="17" viewBox="0 0 18 18" stroke="currentColor" stroke-width="3"><path d="M3 17V9 M9 17V1 M15 17V6"/></svg> <span>${L('stats')}</span></button><select id="lang" aria-label="Language">${codes.map((c,i)=>`<option value="${c}" ${c===lang?'selected':''}>${languages[i]}</option>`).join('')}</select></nav>`
+ $('#lang').onchange=e=>{lang=e.target.value;local.set('language',lang);shell();render()}
+ $('#stat').onclick=stats
+}
+const btn=(id,text,cls='')=>`<button id="${id}" class="${cls}">${text}</button>`
+function head(){return `<section class="hero"><div><small>${APP.tag}</small><h1>${L('title')}</h1><p>${L('intro')}</p></div></section>`}
+function toast(v){const o=$('#toast');o.textContent=v;clearTimeout(toast.timer);toast.timer=setTimeout(()=>o.textContent='',3000)}
+function exportFile(name,s,type='text/plain'){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:type+';charset=utf-8'}));a.download=APP.id+'-'+name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1800)
+}
+function readStats(){
+ let obj=local.get('events')
+ if(!obj||Array.isArray(obj)||typeof obj!=='object')return null
+ const d=Math.floor(Date.now()/86400000)
+ const size=Object.keys(obj).length
+ for(let k in obj)if(!/^\d+$/.test(k)||+k<d-29||+k>d||!Array.isArray(obj[k])||obj[k].length!==3||!obj[k].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=1e7))delete obj[k]
+ if(size!==Object.keys(obj).length)local.set("events",obj)
+ return obj
+}
+function count(i=1){
+ const a=readStats();if(!a)return
+ const row=a[Math.floor(Date.now()/86400000)]??=[0,0,0]
+ row[i]++;local.set('events',a)
+}
+function stats(){
+ const d=$('dialog'),a=readStats(),s=Object.values(a||{}).reduce((v,row)=>v.map((n,i)=>n+row[i]),[0,0,0])
+ d.innerHTML=`<div class="row"><h2>${L('stats')}</h2>${btn('close','×')}</div><p>${L('privacy')}</p>${a?['opens','uses','exports'].map((k,i)=>`<div class="row"><span>${L(k)}</span><b>${s[i]}</b></div>`).join('')+btn('snapshot',L('export')):''} ${btn('opt',L(a?'off':'on'),'primary')}`
+ $('#close').onclick=()=>d.close()
+ $('#opt').onclick=()=>{if(a)local.del('events');else if(local.set('events',{}))count(0);else{d.close();toast(L('error'));return}stats()}
+ if(a)$('#snapshot').onclick=()=>exportFile('usage.json',JSON.stringify({product:APP.id,version:1,counts:s}),'application/json')
+ if(!d.open)d.showModal()
+}
+function download(name,s,mime){count(2);exportFile(name,s,mime)}
+function start(){shell();render();count(0)}
+
+const N=1000,points=Array.from({length:N},(_,i)=>[(73*i+19*i*i)%1009,(91*i+37*i*i)%1013])
+const dist=(i,j)=>Math.hypot(points[i][0]-points[j][0],points[i][1]-points[j][1])
+const distance=t=>t.reduce((sum,a,i)=>sum+dist(a,t[(i+1)%N]),0)
+function nearest(){
+ const left=new Set(Array.from({length:N-1},(_,i)=>i+1)),t=[0]
+ while(left.size){
+  let best=Infinity,id
+  for(const j of left){let d=dist(t.at(-1),j);if(d<best){best=d;id=j}}
+  t.push(id);left.delete(id)
+ }
+ return t
+}
+const greedy=nearest(),reference=distance(DATA),initial=distance(greedy)
+let route=DATA.slice(),undo=[],mode='ref',segment=0
+function valid(t){
+ return Array.isArray(t)&&t.length===N&&t[0]===0&&new Set(t).size===N&&t.every(x=>Number.isInteger(x)&&0<=x&&x<N)
+}
+function use(t,next){
+ if(!valid(t)){toast(L('format'));return}
+ undo.push([route,mode]);if(undo.length>60)undo.shift()
+ route=t.slice();mode=next;count();render()
+}
+function improve(){
+ let gain=1e-8,best
+ for(let i=0;i<N-2;i++){
+  const a=route[i],b=route[i+1],ab=dist(a,b)
+  for(let j=i+2;j<N;j++){
+   if(!i&&j===N-1)continue
+   const c=route[j],d=route[(j+1)%N],saving=ab+dist(c,d)-dist(a,c)-dist(b,d)
+   if(saving>gain){gain=saving;best=[i+1,j]}
+  }
+ }
+ if(!best){toast(L('no'));return}
+ const [i,j]=best
+ segment=i-1;use([...route.slice(0,i),...route.slice(i,j+1).reverse(),...route.slice(j+1)],'2-opt')
+}
+function plot(){
+ const cv=$('#map'),c=cv.getContext('2d'),xy=i=>[29+points[i][0],1035-points[i][1]]
+ c.fillStyle='#0a2533';c.fillRect(0,0,1070,1070)
+ for(let k=0;k<11;k++){c.fillStyle='#173948';c.fillRect(28+k*100,22,1,1017);c.fillRect(28,34+k*100,1010,1)}
+ for(let i=0;i<N;i++){
+  c.strokeStyle=`hsl(${159+i*.052} 75% 64%)`;c.lineWidth=2;c.beginPath();c.moveTo(...xy(route[i]));c.lineTo(...xy(route[(i+1)%N]));c.stroke()
+ }
+ for(let i=0;i<N;i++){let [x,y]=xy(i);c.fillStyle='#cffef3';c.fillRect(x-2,y-2,4,4)}
+ c.strokeStyle='#ffb14e';c.lineWidth=6;c.beginPath()
+ for(let i=0;i<=8;i++)c.lineTo(...xy(route[(segment+i)%N]))
+ c.stroke()
+ for(let id of [0,route[segment]]){c.fillStyle=id?'#ffcb77':'#f27069';c.beginPath();c.arc(...xy(id),9,0,Math.PI*2);c.fill()}
+ $('#path').textContent=Array.from({length:9},(_,i)=>route[(segment+i)%N]).join(' → ')
+ $('#step').value=segment
+}
+function render(){
+ const len=distance(route)
+ $main.innerHTML=head()+`<div class="layout"><article style="padding:10px"><canvas id="map" width="1070" height="1070" style="border-radius:14px;max-height:66vh;object-fit:contain;background:#0a2533;cursor:crosshair"></canvas>
+ <div style="padding:12px" dir="ltr"><b id="path"></b><input type="range" min="0" max="999" aria-label="Segment" class="wide" id="step"></div></article>
+ <aside class="stack"><div class="actions">${btn('ref',L('ref'),mode==='ref'?'primary':'')+btn('near',L('near'),mode==='near'?'primary':'')}</div>
+ <div class="metric"><small>${L('length')}　·　1000 / 1000</small><div class="big" dir="ltr">${len.toFixed(3)}</div><small>Δ ${L('ref')}　${(len-reference).toFixed(3)}</small></div>
+ ${[[L('near'),initial],[L('ref'),reference]].map(([k,v])=>`<div><div class="row"><span>${k}</span><b>${v.toFixed(3)}</b></div><div style="background:var(--hi);height:6px;border-radius:8px;width:${v/Math.max(initial,reference,len)*100}%"></div></div>`).join('')}
+ <div class="actions">${btn('optimize','2-opt · '+L('step'),'primary')+btn('undo',L('undo'))}</div>
+ <label>${L('format')}<textarea id="input" rows="3" maxlength="16000" dir="ltr" placeholder="0, 1, … 999"></textarea></label>
+ <div class="actions">${btn('load',L('load'))+btn('export',L('export')+' TXT')}</div></aside></div>`
+ $('#ref').onclick=()=>use(DATA,'ref');$('#near').onclick=()=>use(greedy,'near')
+ $('#step').oninput=e=>{segment=+e.target.value;plot()}
+ $('#undo').disabled=!undo.length;$('#undo').onclick=()=>{[route,mode]=undo.pop();render()}
+ $('#optimize').onclick=improve
+ $('#map').onclick=e=>{
+  const box=e.currentTarget.getBoundingClientRect(),w=Math.min(box.width,box.height)
+  let x=(e.clientX-box.left-(box.width-w)/2)*1070/w-29,y=1035-(e.clientY-box.top-(box.height-w)/2)*1070/w
+  let best=Infinity
+  route.forEach((v,i)=>{const d=Math.hypot(points[v][0]-x,points[v][1]-y);if(d<best){segment=i;best=d}})
+  plot()
+ }
+ $('#load').onclick=()=>{const s=$('#input').value.trim()
+  if(!/^\d+(?:[\s,，]+\d+)*$/.test(s))return toast(L('format'))
+  use(s.split(/[\s,，]+/).map(Number),'custom')
+ }
+ $('#export').onclick=()=>download('tour.txt',route.join(' '))
+ plot()
+}
+
+start()
+</script></body></html>
