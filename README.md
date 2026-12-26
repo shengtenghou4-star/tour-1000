@@ -2,7 +2,7 @@
 
 Improve and verify a tour through 1,000 cities.
 
-**[Try online · 在线体验](https://shengtenghou4-star.github.io/tour-1000/)** · [Download · 离线包](https://github.com/shengtenghou4-star/tour-1000/releases/download/v1.0.0-rc.2/tour-1000-v1.0.0-rc.2.zip) · [Feedback](https://github.com/shengtenghou4-star/tour-1000/issues)
+**[Try online · 在线体验](https://huggingface.co/spaces/shengtenghou4/tour-1000)** · [Download · 离线包](https://github.com/shengtenghou4-star/tour-1000/releases/download/v1.0.0-rc.2/tour-1000-v1.0.0-rc.2.zip) · [Feedback](https://github.com/shengtenghou4-star/tour-1000/issues)
 
 在同一张千城地图上比较最近邻与参考路线，验证自己的闭合路线。
 
